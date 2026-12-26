@@ -1,0 +1,8 @@
+7,957,216 | 9 transactions | data and execution roots matched
+7,957,217 | 5 transactions | data and execution roots matched
+7,957,218 | 10 transactions | data and execution roots matched
+7,957,219 | 6 transactions | data and execution roots matched
+7,957,220 | 6 transactions | data and execution roots matched
+5 blocks | 36 transactions | 6 header hashes matched both providers
+Q3 #33 | 2 accepted reveals in this interval | exact agreement with index
+The script uses a saved final header hash. It does not verify consensus signatures.

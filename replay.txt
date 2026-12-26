@@ -1,0 +1,10 @@
+Accept                         3,885 shares  2,177,498.250 ZEC
+Reject                            16 shares          0.250 ZEC
+Reconsider at a lower amount      64 shares          7.250 ZEC
+Abstain                            2 shares      1,724.375 ZEC
+
+Q3 #33 | 3,967 distinct shares | 2,179,230.125 ZEC weight | ballot rule PASS
+Validator decryption proofs checked: 28
+Merkle paths checked against supplied roots: 82
+Records checked against mirror blocks: 2
+All four totals match the archived summary. Index completeness is unverified.

@@ -1,0 +1,33 @@
+test_block_interval (__main__.BlockTests.test_block_interval) ... ok
+test_header_alteration (__main__.BlockTests.test_header_alteration) ... ok
+test_interval_gap (__main__.BlockTests.test_interval_gap) ... ok
+test_interval_modified_block (__main__.BlockTests.test_interval_modified_block) ... ok
+test_interval_omitted_in_index (__main__.BlockTests.test_interval_omitted_in_index) ... ok
+test_interval_result_alteration (__main__.BlockTests.test_interval_result_alteration) ... ok
+test_bad_protobuf (__main__.InputTests.test_bad_protobuf) ... ok
+test_duplicate_option (__main__.InputTests.test_duplicate_option) ... ok
+test_duplicate_proposal (__main__.InputTests.test_duplicate_proposal) ... ok
+test_incomplete_index_page (__main__.InputTests.test_incomplete_index_page) ... ok
+test_json_replays_all_choices (__main__.InputTests.test_json_replays_all_choices) ... ok
+test_quorum_boundary (__main__.InputTests.test_quorum_boundary) ... ok
+test_tie_excludes_abstain (__main__.InputTests.test_tie_excludes_abstain) ... ok
+test_change_aggregate (__main__.RecountTests.test_change_aggregate) ... ok
+test_control_and_order (__main__.RecountTests.test_control_and_order) ... ok
+test_corrupt_raw (__main__.RecountTests.test_corrupt_raw) ... ok
+test_corrupt_second_source (__main__.RecountTests.test_corrupt_second_source) ... ok
+test_duplicate_nullifier_distinct_position (__main__.RecountTests.test_duplicate_nullifier_distinct_position) ... ok
+test_duplicate_position (__main__.RecountTests.test_duplicate_position) ... ok
+test_failed_execution (__main__.RecountTests.test_failed_execution) ... ok
+test_missing_quorum (__main__.RecountTests.test_missing_quorum) ... ok
+test_omit_share (__main__.RecountTests.test_omit_share) ... ok
+test_partial_proof (__main__.RecountTests.test_partial_proof) ... ok
+test_substitute_other_option (__main__.RecountTests.test_substitute_other_option) ... ok
+test_tamper_path (__main__.RecountTests.test_tamper_path) ... ok
+test_unrelated_execution_changed (__main__.RecountTests.test_unrelated_execution_changed) ... ok
+test_wrong_count (__main__.RecountTests.test_wrong_count) ... ok
+test_wrong_weight (__main__.RecountTests.test_wrong_weight) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 7.112s
+
+OK

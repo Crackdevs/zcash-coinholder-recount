@@ -1,0 +1,42 @@
+[
+  {
+    "option": 0,
+    "shares": 3885,
+    "units": 17419986,
+    "weight_ZEC": "2,177,498.250",
+    "decryption_proofs": 7,
+    "paths": 0,
+    "header_pairs": 0,
+    "aggregate_hex": "bd8621ce5bf420c3ba7e8102b9c7a53bc337cb394c62d1293e046d115716c902a9bc7a6fed89496d2c7fcfec01cd2897047e0a7ed41b57bfd808dfd321e27c83"
+  },
+  {
+    "option": 1,
+    "shares": 16,
+    "units": 2,
+    "weight_ZEC": "0.250",
+    "decryption_proofs": 7,
+    "paths": 16,
+    "header_pairs": 0,
+    "aggregate_hex": "6a56b074894e328cf31f42a84830db612eb302854b8b27bc24050a6323d2d03f7b6190caf492c4aa38d390c09f3cc050cc0a1b00498553f31b55672b7c6039ba"
+  },
+  {
+    "option": 2,
+    "shares": 64,
+    "units": 58,
+    "weight_ZEC": "7.250",
+    "decryption_proofs": 7,
+    "paths": 64,
+    "header_pairs": 0,
+    "aggregate_hex": "f06bfaea8694e3f20397564920f5d617f44af07e2f169ef3d6e658c023defeb71703b1f710ef8f1bfd3d048fb706217daaad994ce7edca52f83f08dcc6c11391"
+  },
+  {
+    "option": 3,
+    "shares": 2,
+    "units": 13795,
+    "weight_ZEC": "1,724.375",
+    "decryption_proofs": 7,
+    "paths": 2,
+    "header_pairs": 2,
+    "aggregate_hex": "31cb8bc6392d5be59a3d365b5c24f7e6ac4b69ea9099985bb00bb551fb60980ea519ee26b1f25911ab8d32a8544756aa6fd157ad4a45ec291514a7d31e95a202"
+  }
+]
